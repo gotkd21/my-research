@@ -119,6 +119,7 @@ research/devops_suites/
 │   └── microsoft_strategy_analysis.md
 ├── recommendations/
 │   └── executive_summary.md (synthesis & final recommendation)
+│   └── REVISED_executive_summary.md (synthesis & final recommendation)
 └── references/
     └── bibliography.md (all citations)
 ```
@@ -165,12 +166,13 @@ research/devops_suites/
 
 ## How to Use This Research
 
-1. **Start with Executive Summary**: Read `/recommendations/executive_summary.md` for the synthesis and final recommendation
+1. **Start with Executive Summary**: Read `/recommendations/REVISED_executive_summary.md` for the synthesis and final recommendation.  The original research was revised due to lower priority to the full suite of tools including work/task tracking, as opposed to repo/automation focus.  
 2. **Review Platform Details**: Dive into specific platform reports in `/platform_analysis/` for detailed capabilities
 3. **Assess Cost Impact**: Review `/cost_analysis/tco_comparison.md` for budget planning
 4. **Check Integration Fit**: Consult `/integration_capabilities/technology_stack_fit.md` for your specific tech stack
 5. **Learn from Peers**: Read `/smb_feedback/user_experience_analysis.md` for real-world SMB experiences
 6. **Understand Strategic Direction**: Review `/roadmaps/microsoft_strategy_analysis.md` for long-term viability
+7. **Full bibliography/Citations**: Review /references/bibliography.md
 
 ## Next Steps
 
@@ -208,4 +210,4 @@ All research follows the repository's CLAUDE.md standards:
 
 **Last Updated**: October 27, 2025
 **Research Status**: ✅ Complete
-**Final Recommendation**: Available in `/recommendations/executive_summary.md`
+**Final Recommendation**: Available in `/recommendations/REVISED_executive_summary.md`
